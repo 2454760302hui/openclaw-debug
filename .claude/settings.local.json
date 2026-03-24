@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(GIT_TRACE=1 git push -u origin main --force)",
-      "Bash(git config:*)"
-    ]
-  }
-}
